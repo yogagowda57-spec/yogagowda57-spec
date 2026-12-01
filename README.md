@@ -7,7 +7,7 @@ hello, I am Yogananda
 
 🧠 About Me:
 
-* 🎓 AIML Engineering Student
+* 🎓 AIML Engineering Student @ MRIT
 * 🐍 Python learner
 * 🌐 HTML + CSS enjoyer
 * 💻 MY SQL complete with 170 problems
