@@ -1,4 +1,4 @@
-hello, I am Yogananda
+hello everyone, I am Yogananda
 
     READ.REMEMBER.REVICE
     only way to success
